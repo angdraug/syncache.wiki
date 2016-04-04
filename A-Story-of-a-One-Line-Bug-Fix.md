@@ -144,7 +144,7 @@ Now that I can reproduce the bug, checking if fetch_or_add can return a
 nil for something it's not supposed to is as simple as one line of debug
 output. Sure enough, just before the "Template not found" error, I got:
 
-Samizdat: nil value returned for cache key 'rss/http://samizdat/frontpage/updates/en'
+    Samizdat: nil value returned for cache key 'rss/http://samizdat/frontpage/updates/en'
 
 So it was SynCache's fault all along. Makes sense: the fact that the bug
 only reproduces intermittently under high load points at a race

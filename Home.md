@@ -1,1 +1,1 @@
-Welcome to the syncache wiki!
+1. [[A Story of a One-Line Bug Fix]]
